@@ -1,5 +1,5 @@
 {
-const ARTIFACT_URL='https://frankfangcode.github.io/nccu-oic-postcard/'; // public site: shared links point here when this page is previewed inside another page
+const ARTIFACT_URL='https://nccu-oic.github.io/nccu-oic-postcard/'; // public site: shared links point here when this page is previewed inside another page
 const OIC_MAIL='oic@nccu.edu.tw'; // who receives cards sent to NCCU
 const $=i=>document.getElementById(i),T=THREE,V=(x,y,z)=>new T.Vector3(x,y,z),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const TX={
